@@ -15,4 +15,4 @@ A six-card dinner decision kit for busy weeknights. Pick the card that matches y
 | The original dinner plan fell apart | [Plan B](cards/plan-b.md) |
 | We're both saying “anything is fine” | [Dinner for two](cards/for-two.md) |
 
-Different ingredients? [Get two dinner ideas in Decido on Telegram](https://t.me/decido_food_bot). The bot also gives you the steps once you pick. See [why Decido exists](product-note.md).
+Different ingredients? [Get two dinner ideas in Decido on Telegram](https://t.me/decido_food_bot). The bot also gives you the steps once you pick. Visit the [Decido website](https://decido.food/) for more cooking ideas and information about the bot in English and Russian. See [why Decido exists](product-note.md).
